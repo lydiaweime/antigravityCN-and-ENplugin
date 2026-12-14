@@ -1,0 +1,12 @@
+{
+  "name": "bilingual-zh",
+  "displayName": "中英逐句对照 & Antigravity 助手 (Bilingual EN-ZH)",
+  "description": "Enables sentence-by-sentence English-Chinese bilingual responses (no two-column tables) and provides an English-Chinese UI glossary & guide for using Antigravity. 开启逐句中英对照回复（无左右分栏），并内置 Antigravity 软件界面、设置与命令的中英对照指南。",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "介绍一下 Antigravity 左侧栏和设置里的各个英文选项分别是什么意思",
+    "Antigravity 有哪些常用的斜杠命令（/）？请逐句中英对照告诉我",
+    "帮我把接下来发给你的英文界面提示或文档逐句翻译成中英对照"
+  ]
+}
